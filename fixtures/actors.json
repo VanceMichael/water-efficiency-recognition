@@ -3,24 +3,35 @@
     "id": "actor-1",
     "role": "maker",
     "organisation": "maker-a",
-    "token": "synthetic-water-efficiency-recognition-maker"
+    "token": "synthetic-water-efficiency-recognition-maker",
+    "subjectId": "maker-a"
   },
   {
     "id": "actor-2",
     "role": "laboratory",
-    "organisation": "maker-a",
-    "token": "synthetic-water-efficiency-recognition-laboratory"
+    "organisation": "lab-a",
+    "token": "synthetic-water-efficiency-recognition-laboratory",
+    "subjectId": "lab-a"
   },
   {
     "id": "actor-3",
     "role": "certifier",
     "organisation": "maker-a",
-    "token": "synthetic-water-efficiency-recognition-certifier"
+    "token": "synthetic-water-efficiency-recognition-certifier",
+    "subjectId": "maker-a"
   },
   {
     "id": "actor-4",
     "role": "market",
-    "organisation": "maker-a",
-    "token": "synthetic-water-efficiency-recognition-market"
+    "organisation": "market-a",
+    "token": "synthetic-water-efficiency-recognition-market",
+    "subjectId": "market-a"
+  },
+  {
+    "id": "market-b-agent",
+    "role": "market",
+    "subjectId": "market-b",
+    "organisation": "market-b",
+    "token": "synthetic-q10-market-b-agent"
   }
 ]
