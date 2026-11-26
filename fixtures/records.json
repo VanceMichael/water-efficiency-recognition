@@ -1,0 +1,162 @@
+[
+  {
+    "id": "maker-a",
+    "kind": "maker",
+    "links": [],
+    "name": "合成卫浴厂"
+  },
+  {
+    "id": "lab-a",
+    "kind": "lab",
+    "links": [],
+    "recognisedMethods": [
+      "flow-v1",
+      "durability-v1"
+    ]
+  },
+  {
+    "id": "market-a",
+    "kind": "market",
+    "links": [],
+    "standards": [
+      "bay-v1"
+    ],
+    "requiredMethods": [
+      "flow-v1",
+      "durability-v1"
+    ]
+  },
+  {
+    "id": "market-b",
+    "kind": "market",
+    "links": [],
+    "standards": [
+      "bay-v1",
+      "bay-v2"
+    ],
+    "requiredMethods": [
+      "flow-v1",
+      "durability-v1"
+    ],
+    "additionalDocs": [
+      "production-start"
+    ]
+  },
+  {
+    "id": "model-a",
+    "kind": "model",
+    "links": [
+      "maker-a"
+    ],
+    "family": "tap-1",
+    "restrictor": "R1",
+    "waterway": "W1",
+    "appearance": "silver",
+    "startsAt": "2026-01-01"
+  },
+  {
+    "id": "model-b",
+    "kind": "model",
+    "links": [
+      "maker-a"
+    ],
+    "family": "tap-1",
+    "restrictor": "R1",
+    "waterway": "W1",
+    "appearance": "black",
+    "startsAt": "2026-01-01"
+  },
+  {
+    "id": "model-a2",
+    "kind": "incoming-model-change",
+    "links": [
+      "model-a"
+    ],
+    "restrictor": "R2",
+    "waterway": "W1",
+    "startsAt": "2026-12-10",
+    "revision": 2
+  },
+  {
+    "id": "sample-a",
+    "kind": "sample",
+    "links": [
+      "model-a",
+      "lab-a"
+    ],
+    "serial": "S-A"
+  },
+  {
+    "id": "report-a",
+    "kind": "report",
+    "links": [
+      "sample-a",
+      "lab-a"
+    ],
+    "standard": "bay-v1",
+    "methods": [
+      "flow-v1",
+      "durability-v1"
+    ],
+    "issuedAt": "2026-11-01",
+    "digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+  },
+  {
+    "id": "report-b",
+    "kind": "report",
+    "links": [
+      "sample-a",
+      "lab-a"
+    ],
+    "standard": "bay-v2",
+    "methods": [
+      "flow-v1",
+      "durability-v1"
+    ],
+    "issuedAt": "2026-11-20",
+    "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+  },
+  {
+    "id": "grant-a",
+    "kind": "report-use-grant",
+    "links": [
+      "maker-a",
+      "report-a"
+    ],
+    "startsAt": "2026-11-01",
+    "until": "2027-11-01"
+  },
+  {
+    "id": "application-a",
+    "kind": "application-proposal",
+    "links": [
+      "model-a",
+      "model-b",
+      "report-a",
+      "market-a"
+    ],
+    "productionFrom": "2026-11-01"
+  },
+  {
+    "id": "application-b",
+    "kind": "application-proposal",
+    "links": [
+      "model-a",
+      "report-a",
+      "market-b"
+    ],
+    "productionFrom": "2026-11-01"
+  },
+  {
+    "id": "withdraw-a",
+    "kind": "incoming-report-withdrawal",
+    "links": [
+      "report-a"
+    ],
+    "affectedModels": [
+      "model-a"
+    ],
+    "reason": "sample_identity",
+    "at": "2026-12-11T00:00:00Z"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "registry",
+    "required": [
+      "submissionId",
+      "marketId",
+      "models",
+      "reportDigest"
+    ],
+    "example": {
+      "submissionId": "submission-sample",
+      "marketId": "market-a",
+      "models": [
+        "model-a"
+      ],
+      "reportDigest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    }
+  },
+  {
+    "name": "revocation",
+    "required": [
+      "certificateId",
+      "marketId",
+      "reason"
+    ],
+    "example": {
+      "certificateId": "certificate-sample",
+      "marketId": "market-a",
+      "reason": "report_withdrawn"
+    }
+  }
+]

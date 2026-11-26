@@ -1,0 +1,26 @@
+[
+  {
+    "id": "actor-1",
+    "role": "maker",
+    "organisation": "maker-a",
+    "token": "synthetic-water-efficiency-recognition-maker"
+  },
+  {
+    "id": "actor-2",
+    "role": "laboratory",
+    "organisation": "maker-a",
+    "token": "synthetic-water-efficiency-recognition-laboratory"
+  },
+  {
+    "id": "actor-3",
+    "role": "certifier",
+    "organisation": "maker-a",
+    "token": "synthetic-water-efficiency-recognition-certifier"
+  },
+  {
+    "id": "actor-4",
+    "role": "market",
+    "organisation": "maker-a",
+    "token": "synthetic-water-efficiency-recognition-market"
+  }
+]
